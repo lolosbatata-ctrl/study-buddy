@@ -1,0 +1,21 @@
+import { StyleSheet, Text, View } from 'react-native';
+
+import { Message } from '@/lib/ai';
+
+export default function MessageBubble({ message }: { message: Message }) {
+  const isUser = message.role === 'user';
+
+  return (
+    <View style={[styles.bubble, isUser ? styles.user : styles.assistant]}>
+      <Text style={isUser ? styles.userText : styles.assistantText}>{message.content}</Text>
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  bubble: { maxWidth: '85%', borderRadius: 14, paddingVertical: 10, paddingHorizontal: 14, marginBottom: 8 },
+  user: { alignSelf: 'flex-end', backgroundColor: '#2563eb' },
+  assistant: { alignSelf: 'flex-start', backgroundColor: '#ffffff', borderWidth: 1, borderColor: '#e5e7eb' },
+  userText: { color: '#ffffff', fontSize: 16 },
+  assistantText: { color: '#111827', fontSize: 16 },
+});
