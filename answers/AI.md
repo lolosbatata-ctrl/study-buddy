@@ -14,3 +14,6 @@ With this version of the code there is no error handling: the request fails with
 
 ## Question 5
 try runs the code that may fail (the call to the model). catch runs only if it fails and shows the error message. finally runs in both cases and turns the loading indicator off.
+
+## Question 6
+_To fill in after I run this myself:_ the question the model asks me in Quiz me mode.
