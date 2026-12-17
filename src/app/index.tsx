@@ -61,6 +61,11 @@ export default function ChatScreen() {
           </Pressable>
         ))}
       </View>
+      {messages.length > 0 && (
+        <Pressable disabled={loading} onPress={() => { setMessages([]); setError(''); }}>
+          <Text style={styles.clear}>Clear</Text>
+        </Pressable>
+      )}
       <FlatList
         style={styles.list}
         data={messages}
@@ -98,6 +103,7 @@ const styles = StyleSheet.create({
   modeActive: { backgroundColor: '#111827', borderColor: '#111827' },
   modeText: { color: '#111827' },
   modeTextActive: { color: '#ffffff' },
+  clear: { color: '#b91c1c', textAlign: 'right', marginBottom: 8 },
   list: { flex: 1 },
   empty: { color: '#6b7280', textAlign: 'center', marginTop: 40 },
   status: { flexDirection: 'row', alignItems: 'center', gap: 8, marginBottom: 8 },
