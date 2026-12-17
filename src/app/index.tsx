@@ -17,6 +17,10 @@ const MODES = [
     label: 'Fix my code',
     prompt: 'You are a programming tutor. Find the bug in the code the student sends, explain it in one or two sentences, then show the corrected code.',
   },
+  {
+    label: 'Revision plan',
+    prompt: 'You are a study coach. The student gives you a topic or an exam. Write a revision plan in 5 short numbered steps, each with a time in minutes, and end with one question to test themselves.',
+  },
 ];
 
 export default function ChatScreen() {

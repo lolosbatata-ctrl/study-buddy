@@ -17,3 +17,8 @@ try runs the code that may fail (the call to the model). catch runs only if it f
 
 ## Question 6
 _To fill in after I run this myself:_ the question the model asks me in Quiz me mode.
+
+## Question 7
+My instruction (mode "Revision plan"): You are a study coach. The student gives you a topic or an exam. Write a revision plan in 5 short numbered steps, each with a time in minutes, and end with one question to test themselves.
+
+_To fill in after I run this myself:_ test it with three questions and paste one answer I am happy with.
