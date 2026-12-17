@@ -11,3 +11,6 @@ _To fill in after I run this myself:_ how many seconds my laptop takes to answer
 
 ## Question 4
 With this version of the code there is no error handling: the request fails with an unhandled error and no answer ever appears. It is a problem because the user cannot tell whether the app is working, slow or broken, or what to do about it.
+
+## Question 5
+try runs the code that may fail (the call to the model). catch runs only if it fails and shows the error message. finally runs in both cases and turns the loading indicator off.
